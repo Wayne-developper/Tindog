@@ -6,7 +6,7 @@ This project was created to practice front-end development, responsive layouts, 
 
 ## Live Demo
 
-[View the live website](YOUR-GITHUB-PAGES-LINK)
+[View the live website](https://wayne-developper.github.io/Tindog/)
 
 
 ## About the Project
